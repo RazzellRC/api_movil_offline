@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Usuarios API</string>
+    <string name="actualizar">Actualizar</string>
+    <string name="cargando">¡Actualizando, no te vayas a tomar un café!</string>
+    <string name="sin_internet">Sin conexión a internet</string>
+    <string name="cargando_desde_local">Cargando datos desde almacenamiento local...</string>
+    <string name="admin">Admin</string>
+    <string name="cliente">Cliente</string>
+    <string name="nombre">Nombre:</string>
+    <string name="email">Email:</string>
+    <string name="telefono">Teléfono:</string>
+    <string name="rol">Rol:</string>
+</resources>
